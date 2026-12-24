@@ -61,3 +61,5 @@ python -c "from biogasflex.run import volatility_sensitivity as v; v()"
 python -m biogasflex.figures
 pytest
 ```
+
+Code: MIT licence. Data keep the licences of their sources.
